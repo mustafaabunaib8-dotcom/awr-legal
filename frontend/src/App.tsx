@@ -8,7 +8,7 @@ import Search from './pages/Search';
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/awr-legal">
       <Layout>
         <Routes>
           <Route path="/" element={<Dashboard />} />
